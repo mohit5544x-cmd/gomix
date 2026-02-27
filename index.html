@@ -1,0 +1,85 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    text-align: center;
+    font-family: Arial;
+    margin-top: 120px;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+  }
+
+  .logo {
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    text-shadow: 0 0 15px white;
+  }
+
+  .logo span {
+    display: inline-block;
+    animation: bounce 1.5s infinite alternate;
+  }
+
+  @keyframes bounce {
+    from { transform: translateY(0px); }
+    to { transform: translateY(-15px); }
+  }
+
+  .g { color: #4285F4; }
+  .o { color: #EA4335; }
+  .m { color: #FBBC05; }
+  .i { color: #34A853; }
+  .x { color: #FF6D00; }
+
+  input {
+    width: 60%;
+    max-width: 300px;
+    height: 40px;
+    font-size: 16px;
+    border-radius: 20px;
+    border: none;
+    padding-left: 15px;
+  }
+
+  button {
+    height: 40px;
+    font-size: 16px;
+    border-radius: 20px;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background-color: black;
+    color: white;
+  }
+</style>
+</head>
+
+<body>
+
+<h1 class="logo">
+  <span class="g">G</span>
+  <span class="o">o</span>
+  <span class="m">m</span>
+  <span class="i">i</span>
+  <span class="x">x</span>
+</h1>
+
+<input type="text" id="searchBox" placeholder="Search Gomix...">
+<br><br>
+<button onclick="search()">Search</button>
+
+<script>
+  function search() {
+    var text = document.getElementById("searchBox").value;
+    window.location.href =
+    "https://www.google.com/search?q=" + text;
+  }
+</script>
+
+</body>
+</html>
